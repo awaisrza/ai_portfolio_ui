@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional subtle glass token */
+:root {
+  --glass: rgba(255,255,255,0.7);
+  --glass-border: rgba(15,23,42,0.08);
+}
+.glass {
+  @apply backdrop-blur-md border rounded-xl shadow-soft;
+  background: var(--glass);
+  border-color: var(--glass-border);
+}
